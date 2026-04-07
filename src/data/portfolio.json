@@ -1,0 +1,223 @@
+{
+  "nav": {
+    "links": [
+      { "label": "About",      "href": "#about" },
+      { "label": "Skills",     "href": "#skills" },
+      { "label": "Projects",   "href": "#projects" },
+      { "label": "Experience", "href": "#experience" }
+    ],
+    "cta": { "label": "Hire me", "href": "#contact" }
+  },
+
+  "hero": {
+    "tagline": "Associate - Project",
+    "nameFirst": "Mohit",
+    "nameHighlight": "Panchani",
+    "subtitle": "Starlims Developer · MS SQL Server · JavaScript · LIMS · Health Industry",
+    "cta": [
+      { "label": "View my work", "href": "#projects", "variant": "primary" },
+      { "label": "Get in touch", "href": "#contact",  "variant": "secondary" }
+    ],
+    "scrollLabel": "Scroll"
+  },
+
+  "personal": {
+    "fullName":    "Mohit Panchani",
+    "title":       "Associate - Project at Cognizant",
+    "location":    "Ahmedabad, Gujarat, India",
+    "email":       "pachanimohit34@gmail.com",
+    "phone":       "+91 7383813283",
+    "linkedinUrl": "https://www.linkedin.com/in/mohit-panchani-170a89134"
+  },
+
+  "about": {
+    "label":             "About me",
+    "headlineStatic":    "Building systems that",
+    "headlineHighlight": "scale & endure",
+    "bio": [
+      "Professional Starlims Developer with 5+ years of experience in the health industry. Known for problem-solving and ownership skills, consistently making impactful contributions to development projects.",
+      "Seeking new challenges and opportunities for growth with like-minded professionals who are making a difference in the world and showcasing their skills."
+    ]
+  },
+
+  "stats": [
+    { "value": "5+", "label": "Years Experience" },
+    { "value": "2",  "label": "Companies" },
+    { "value": "4",  "label": "Projects Shipped" },
+    { "value": "2",  "label": "Awards" }
+  ],
+
+  "skills": {
+    "label":       "Technical skills",
+    "headline":    "What I build with",
+    "description": "Click any category to explore the specific technologies in that domain.",
+    "categories": [
+      {
+        "id":    "starlims",
+        "label": "Starlims",
+        "icon":  "Server",
+        "color": "#6366f1",
+        "skills": [
+          { "name": "Starlims Scripting Language", "confidence": 92, "years": "3+ yrs" },
+          { "name": "Starlims Designer",            "confidence": 90, "years": "3+ yrs" },
+          { "name": "Instrument Integration",       "confidence": 85, "years": "3+ yrs" },
+          { "name": "Workflow Engine",              "confidence": 82, "years": "2+ yrs" },
+          { "name": "QBE Automation",               "confidence": 85, "years": "1+ yrs" }
+        ]
+      },
+      {
+        "id":    "databases",
+        "label": "Databases",
+        "icon":  "Database",
+        "color": "#10b981",
+        "skills": [
+          { "name": "MS SQL Server", "confidence": 90, "years": "5+ yrs" },
+          { "name": "Oracle",        "confidence": 80, "years": "1+ yrs" },
+          { "name": "SQL",           "confidence": 90, "years": "5+ yrs" }
+        ]
+      },
+      {
+        "id":    "cloud",
+        "label": "Cloud & Infrastructure",
+        "icon":  "Cloud",
+        "color": "#22d3ee",
+        "skills": [
+          { "name": "Azure",               "confidence": 75, "years": "2+ yrs" },
+          { "name": "App Gateway",         "confidence": 72, "years": "1+ yrs" },
+          { "name": "Load Balancer",       "confidence": 72, "years": "1+ yrs" },
+          { "name": "Server Maintenance",  "confidence": 85, "years": "2+ yrs" }
+        ]
+      },
+      {
+        "id":    "languages",
+        "label": "Languages",
+        "icon":  "Code2",
+        "color": "#fb923c",
+        "skills": [
+          { "name": "JavaScript", "confidence": 70, "years": "2+ yrs" },
+          { "name": "SQL",        "confidence": 90, "years": "5+ yrs" }
+        ]
+      },
+      {
+        "id":    "quality",
+        "label": "Quality & Testing",
+        "icon":  "FlaskConical",
+        "color": "#84cc16",
+        "skills": [
+          { "name": "Unit Testing",     "confidence": 82, "years": "3+ yrs" },
+          { "name": "UAT",              "confidence": 85, "years": "3+ yrs" },
+          { "name": "QM / LIMS Domain", "confidence": 88, "years": "2+ yrs" }
+        ]
+      },
+      {
+        "id":    "practices",
+        "label": "Practices",
+        "icon":  "Layers",
+        "color": "#f59e0b",
+        "skills": [
+          { "name": "Agile Development",    "confidence": 85, "years": "3+ yrs" },
+          { "name": "Data Migration",       "confidence": 88, "years": "3+ yrs" },
+          { "name": "Site Installation",    "confidence": 85, "years": "3+ yrs" },
+          { "name": "Database Restoration", "confidence": 82, "years": "3+ yrs" }
+        ]
+      }
+    ]
+  },
+
+  "projects": {
+    "label":    "Work",
+    "headline": "Selected projects",
+    "items": [
+      {
+        "title":       "QBE Automation & CoA Automation",
+        "subtitle":    "Cognizant · StarLIMS · Data Analysis · Health Industry",
+        "description": "Developed QBE (Query by Example) Automation for streamlined data analysis within StarLIMS, and automated the generation of Certificates of Analysis (CoA), significantly reducing manual effort and improving accuracy in laboratory reporting workflows.",
+        "tags":        ["StarLIMS", "QBE", "CoA", "MS SQL Server", "Starlims Scripting"],
+        "accent":      "#6366f1",
+        "metrics":     ["Automated CoA generation", "Streamlined QBE data analysis", "Performance improvements & debugging"]
+      },
+      {
+        "title":       "Upgrade v10 → v12 · Life Science Domain",
+        "subtitle":    "Capgemini Engineering · Jan 2023 – Present",
+        "description": "Upgraded a legacy STARLIMS system to the latest product version in the Life Science Domain. Configured and enhanced the Workflow Engine Application, collaborated with APIs for seamless third-party integrations, and ensured outstanding user experience with the STARLIMS product.",
+        "tags":        ["StarLIMS", "Workflow Engine", "API Integration", "Life Science", "v12 Upgrade"],
+        "accent":      "#10b981",
+        "metrics":     ["Legacy system modernisation", "Workflow engine enhancement", "Third-party API integration"]
+      },
+      {
+        "title":       "Upgrade v10 → v12 · Public Health Domain",
+        "subtitle":    "Capgemini Engineering · Jul 2021 – Aug 2023",
+        "description": "Upgraded STARLIMS customer from version 10 to the latest product version. Handled on-site software installation, database restoration and data integrity, application customisation, instrument integration, unit testing, SDP package creation, and led the UAT phase.",
+        "tags":        ["StarLIMS", "MS SQL Server", "Instrument Integration", "UAT", "SDP Packages"],
+        "accent":      "#f59e0b",
+        "metrics":     ["On-site installation & DB restoration", "Instrument integration", "End-to-end UAT phase"]
+      },
+      {
+        "title":       "Utility Customization for STARLIMS · SSL",
+        "subtitle":    "Capgemini Engineering · Apr 2021 – Jun 2023",
+        "description": "Developed a utility to assist users in differentiating data from the Comparison Log during data migration from older to the latest product version. Generated Excel reports from Comparison Logs, categorised data by table type, and significantly reduced time and effort for first-time data migrations.",
+        "tags":        ["StarLIMS", "Data Migration", "Excel Automation", "Comparison Log", "SSL"],
+        "accent":      "#22d3ee",
+        "metrics":     ["25% increase in utility efficiency", "30% reduction in utility costs", "98% client satisfaction rate"]
+      },
+      {
+        "title":       "Attendance Management · Arduino Uno",
+        "subtitle":    "Gujarat Technological University · Aug 2019 – Jan 2020",
+        "description": "Developed a comprehensive attendance tracking system utilising Arduino Uno and Generalate Log to accurately record work hours. Showcased technical proficiency by building a fully functional system without any live applications during Degree Days.",
+        "tags":        ["Arduino Uno", "Generalate Log", "Embedded Systems", "GTU"],
+        "accent":      "#a78bfa",
+        "metrics":     ["Functional attendance tracking", "No live application dependency", "Showcased at Degree Days"]
+      }
+    ]
+  },
+
+  "experience": {
+    "label":    "Career",
+    "headline": "Experience",
+    "items": [
+      {
+        "role":     "Associate - Project",
+        "company":  "Cognizant",
+        "period":   "Jan 2024 – Present",
+        "location": "Ahmedabad, India",
+        "bullets": [
+          "Overseeing production support activities and enhancement requests.",
+          "Managing server maintenance across development, production, and testing environments.",
+          "Serving as the Subject Matter Expert (SME) for Starlims in all support-related tasks.",
+          "Accumulating experience in the Quality Management (QM) domain for Laboratory Information Management Systems (LIMS).",
+          "Engaging with Oracle databases for various data-related activities.",
+          "Developed QBE Automation for data analysis and automated Certificate of Analysis (CoA) generation in StarLIMS.",
+          "Focused on performance improvements, debugging core system issues, and resolving them within established timelines."
+        ]
+      },
+      {
+        "role":     "Professional I",
+        "company":  "Capgemini India",
+        "period":   "Jan 2021 – Jan 2024",
+        "location": "Ahmedabad, India",
+        "bullets": [
+          "Successfully completed two projects for a diverse range of clients, demonstrating versatility and adaptability.",
+          "Proficient in managing site installation, database restoration, data migration, custom application development, enhancements and configurations.",
+          "Expertise in Starlims development, employing innovative strategies to enhance system functionality and user experience.",
+          "Proven ability to deliver high-quality results within tight deadlines, ensuring customer satisfaction.",
+          "Strong problem-solving skills to address technical issues and provide effective solutions.",
+          "Established history of collaborating effectively with cross-functional teams and stakeholders to meet project goals.",
+          "Analyzed extensive datasets using statistical techniques to derive actionable insights."
+        ]
+      }
+    ]
+  },
+
+  "awards": [
+    { "title": "Gem Award — Outstanding Contribution to the Public Health Domain", "org": "Capgemini Engineering" },
+    { "title": "Rising Star — Exceptional performance in SSL utility customization", "org": "Capgemini Engineering" }
+  ],
+
+  "contact": {
+    "label":             "Get in touch",
+    "headlineStatic":    "Let's build something",
+    "headlineHighlight": "impactful together",
+    "body":              "Open to Starlims development and LIMS-focused roles in the health industry, as well as opportunities in software engineering and data-driven systems. I will get back to you within 24 hours.",
+    "ctaLinkedin":       "LinkedIn"
+  }
+}
